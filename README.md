@@ -38,4 +38,4 @@ Celular/tablet antigo virando painel de mesa — contribuidor com PRs mergeados:
 
 ---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=tznOG&show_icons=true&theme=dark&include_all_commits=false)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=tznOG&show_icons=true&theme=dark&include_all_commits=false&cache_seconds=1800)
